@@ -1,5 +1,6 @@
 import { Component } from "react";
-import { Row, Col, Modal, CloseButton } from "react-bootstrap";
+import { Row, Col, Modal, CloseButton, Button } from "react-bootstrap";
+import { Link } from "react-router-dom";
 import { buildOmdbUrl } from "../config";
 import Loading from "./Loading";
 import ErrorAlert from "./ErrorAlert";
@@ -95,6 +96,18 @@ class Gallery extends Component {
                     <span className="text-light opacity-75 small">
                       {selectedMovie.Year} · Recensioni
                     </span>
+                    <div>
+                      <Button
+                        as={Link}
+                        to={`/movie-details/${selectedMovie.imdbID}`}
+                        variant="light"
+                        size="sm"
+                        className="mt-2"
+                        onClick={() => this.setState({ selectedMovie: null })}
+                      >
+                        Dettagli film
+                      </Button>
+                    </div>
                   </div>
                 </div>
               </div>

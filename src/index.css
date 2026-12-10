@@ -206,3 +206,16 @@ body {
     transform: translateY(0);
   }
 }
+
+/* ========== PAGINA DETTAGLI ========== */
+.details-poster {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+}
+
+/* Voce del menu attiva */
+.netflix-nav .nav-link.active {
+  color: #fff !important;
+  font-weight: 700;
+}
